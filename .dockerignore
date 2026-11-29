@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+.pytest_cache
+**/__pycache__
+data
+results
+reports
+tests
+evaluation
+scripts
+*.pdf
+models/export_check_*.json
