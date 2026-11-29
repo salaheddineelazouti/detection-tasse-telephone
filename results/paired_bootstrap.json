@@ -1,0 +1,46 @@
+{
+  "n_resamples": 1000,
+  "seed": 0,
+  "level": 0.95,
+  "split": "test",
+  "comparisons": [
+    {
+      "a": "dfine_small",
+      "b": "dfine_nano",
+      "per_class": {
+        "cup": {
+          "precision": {
+            "difference": 0.07190816816518475,
+            "interval": [
+              0.029135958323085093,
+              0.1189988888838551
+            ]
+          },
+          "recall": {
+            "difference": 0.06164383561643827,
+            "interval": [
+              0.011180804769001497,
+              0.10517790222746225
+            ]
+          }
+        },
+        "cell phone": {
+          "precision": {
+            "difference": 0.0871726140615402,
+            "interval": [
+              0.020622174114983835,
+              0.1529868701394228
+            ]
+          },
+          "recall": {
+            "difference": 0.12,
+            "interval": [
+              0.0457442067736186,
+              0.19074084228997584
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

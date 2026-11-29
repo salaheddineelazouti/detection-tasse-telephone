@@ -1,0 +1,6 @@
+{
+  "configs": [
+    {"name": "dfine_small", "model": "dfine_small", "num_threads": 8},
+    {"name": "dfine_nano", "model": "dfine_nano", "num_threads": 8}
+  ]
+}
