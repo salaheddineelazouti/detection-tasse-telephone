@@ -1,0 +1,25 @@
+# Tests unitaires, tests de l'API avec un faux détecteur et tests d'intégration avec le vrai
+# modèle ONNX (versionné dans models/). Les tests qui lisent les images ou les annotations COCO
+# sont ignorés : data/coco n'est pas versionné.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            requirements*.txt
+            constraints.txt
+      - name: Installation
+        run: pip install -r requirements-dev.txt
+      - name: Tests
+        run: python -m pytest

@@ -1,0 +1,17 @@
+[project]
+name = "detection-cup-cell-phone"
+version = "1.0.0"
+description = "Service HTTP de détection des classes cup et cell phone (D-FINE, ONNX Runtime, CPU)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = [
+    "integration: test qui charge le vrai modèle ONNX (ignoré si models/*.onnx est absent)",
+]
+filterwarnings = [
+    # avertissement interne de starlette.testclient avec anyio >= 4.15
+    "ignore:The anyio.abc.BlockingPortal alias is deprecated:DeprecationWarning",
+]

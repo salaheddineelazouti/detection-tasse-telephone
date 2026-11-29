@@ -1,0 +1,8 @@
+# Tests et évaluation
+-r requirements.txt
+pytest==9.1.1
+# client HTTP utilisé par starlette.testclient (TestClient des tests de l'API)
+httpx2==2.12.0
+pycocotools==2.0.11
+matplotlib==3.11.0
+psutil==7.2.2
