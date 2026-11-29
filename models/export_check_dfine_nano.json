@@ -1,0 +1,18 @@
+{
+  "images": 20,
+  "threshold": 0.3,
+  "pixel_max_abs_diff": 0.003922,
+  "pixel_mean_abs_diff": 0.0,
+  "pixels_differing_fraction": 1.2e-05,
+  "images_with_different_detections_ort_vs_torch": 0,
+  "images_with_different_detections_service_vs_hf": 0,
+  "max_box_diff_px_ort_vs_torch": 0.000122,
+  "max_score_diff_ort_vs_torch": 4e-06,
+  "max_box_diff_px_service_vs_hf": 0.087006,
+  "max_score_diff_service_vs_hf": 7e-05,
+  "images_with_different_detections_postprocess_numpy_vs_hf": 0,
+  "max_box_diff_px_postprocess_numpy_vs_hf": 3.4e-05,
+  "max_score_diff_postprocess_numpy_vs_hf": 0.0,
+  "model": "dfine_nano",
+  "onnx_sha256": "46418b100fdc768c4eab74cf02fdfb9182ca891e8ea825419c66fd2a4826a133"
+}

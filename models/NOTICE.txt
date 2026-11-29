@@ -1,0 +1,20 @@
+Poids des modèles de détection (fichiers .onnx de ce dossier)
+
+dfine_small.onnx
+  Origine : https://huggingface.co/ustc-community/dfine-small-coco
+  Révision : f79e65b5fbb33ceb9d3ebba042955d7410c608f8
+
+dfine_nano.onnx
+  Origine : https://huggingface.co/ustc-community/dfine-nano-coco
+  Révision : 066438d3d8f0da137a37b38fdf3368fd4afceced
+
+Licence des poids d'origine : Apache License 2.0 (champ license de la fiche de chaque
+modèle), texte complet dans LICENSE-APACHE-2.0.txt.
+
+Modification : conversion au format ONNX (opset 17, entrée fixe 1 x 3 x 640 x 640) par
+scripts/export_onnx.py, sans changement des poids. Empreintes SHA-256 dans models.json.
+
+Modèle : D-FINE, Yansong Peng, Hebei Li, Peixi Wu, Yueyi Zhang, Xiaoyan Sun, Feng Wu,
+« D-FINE: Redefine Regression Task in DETRs as Fine-grained Distribution Refinement »,
+https://arxiv.org/abs/2410.13842. Implémentation Hugging Face transformers.
+Données d'entraînement (fiche du modèle) : COCO train2017.

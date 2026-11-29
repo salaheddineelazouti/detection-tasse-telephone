@@ -1,0 +1,13 @@
+# Export des modèles Hugging Face vers ONNX (inutile pour le service)
+-r requirements-dev.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+# Linux et Windows : version CPU (+cpu) ; macOS : version standard, sans suffixe +cpu sur cet index
+torch==2.14.0+cpu; sys_platform != "darwin"
+torch==2.14.0; sys_platform == "darwin"
+torchvision==0.29.2+cpu; sys_platform != "darwin"
+torchvision==0.29.2; sys_platform == "darwin"
+transformers==5.19.0
+huggingface_hub==1.33.0
+safetensors==0.8.0
+onnx==1.23.2
+onnxscript==0.7.2
