@@ -30,7 +30,7 @@ Versions principales : Python 3.11.9, fastapi 0.140.13, uvicorn 0.51.0, onnxrunt
 |---|---|---|
 | Windows 11, Python 3.11.9 | Service, tests, évaluation, export ONNX | Testé |
 | Conteneur Docker Linux (`python:3.11-slim`) | Construction de l'image, `GET /health`, `POST /detect` | Testé |
-| Ubuntu (GitHub Actions, `.github/workflows/ci.yml`) | Tests | Non exécuté |
+| Ubuntu (GitHub Actions, `.github/workflows/ci.yml`) | Installation, tests | Testé |
 | Linux hors Docker, macOS | Aucun | Non testé |
 | GPU | Aucun | Non utilisé (CPU seulement) |
 
@@ -228,7 +228,7 @@ python -m pytest -m "not integration"   # sans les tests qui chargent le vrai mo
 | `test_splits.py` | Partition et reproduction du split dev/test. |
 | `test_integration.py` | Vrai modèle ONNX : tasse trouvée sur l'image COCO 311303, liste vide sur une image grise, `/health`. |
 
-pytest affiche la raison de chaque test ignoré (option `-ra`, fixée dans `pyproject.toml`) : 2 tests demandent PyTorch (`requirements-export.txt`), 4 demandent `data/coco`. Avec `requirements-dev.txt` seul et sans données, configuration prévue pour l'intégration continue (`ci.yml`, non exécutée), 79 tests passent et 6 sont ignorés.
+pytest affiche la raison de chaque test ignoré (option `-ra`, fixée dans `pyproject.toml`) : 2 tests demandent PyTorch (`requirements-export.txt`), 4 demandent `data/coco`. Avec `requirements-dev.txt` seul et sans données, configuration de l'intégration continue (`ci.yml`), 79 tests passent et 6 sont ignorés.
 
 Non couvert par les tests : serveur uvicorn réel (les tests utilisent le `TestClient` de Starlette), requêtes simultanées et verrou d'inférence, latence, image Docker, scripts `download_coco.py` et `export_onnx.py`, exécution complète de `evaluation/run.py`, corps multipart sans délimiteur final, entrées MPO et APNG, images valides proches de 40 millions de pixels (mémoire).
 
